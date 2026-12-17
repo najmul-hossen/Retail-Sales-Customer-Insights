@@ -32,7 +32,7 @@ python generate_data.py
 python analyze.py
 ```
 
-The first command creates 1,200 reproducible synthetic transaction rows in `data/retail_sales.csv`. The analysis script then creates summary CSVs and chart images in `reports/`.
+The repository already includes `data/retail_sales.csv` (1,200 synthetic transaction rows) so you can inspect or import it immediately. Run `python generate_data.py` whenever you want to regenerate the dataset. The analysis script then creates summary CSVs and chart images in `reports/`.
 
 ## SQL analysis
 After generating the dataset, import `data/retail_sales.csv` into PostgreSQL as `retail_sales`, then execute `sql/analysis_queries.sql`.
