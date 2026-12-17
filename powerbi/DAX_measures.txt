@@ -1,0 +1,6 @@
+Total Revenue = SUM(retail_sales[net_sales])
+Total Orders = DISTINCTCOUNT(retail_sales[order_id])
+Unique Customers = DISTINCTCOUNT(retail_sales[customer_id])
+Units Sold = SUM(retail_sales[quantity])
+Average Order Value = DIVIDE([Total Revenue], [Total Orders], 0)
+Revenue per Customer = DIVIDE([Total Revenue], [Unique Customers], 0)
