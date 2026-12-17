@@ -1,1 +1,4 @@
-__pycache__/\n.venv/\nvenv/\n*.py[cod]\ndata/*.csv\nreports/*.csv\nreports/*.png\n
+__pycache__/
+.venv/
+venv/
+*.py[cod]
